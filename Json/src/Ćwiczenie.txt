@@ -1,0 +1,14 @@
+1. Dlaczego JSON jest lepszy od .txt?
+-JSON jest lepszy, bo: ma strukturę (klucze + wartości)
+-łatwo zamienia się na obiekty (np. przez Jackson)
+-jest czytelny dla człowieka
+-jest standardem (REST API)
+
+2. Brak pustego konstruktora
+Jeśli usuniesz Student, Jackson wyrzuci błąd:
+Cannot construct instance
+Bo musi stworzyć obiekt, potem ustawić pola setterami.
+Bez konstruktora nie może utworzyć obiektu.
+
+3. transient
+Do wykluczenia określonego pola klasy z procesu serializacji.
